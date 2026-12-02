@@ -1,0 +1,203 @@
+:root {
+  --color-font: #000;
+  --color-bg: #fff;
+}
+
+html {
+  padding: 0;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.4;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  background-color: #e9e9f5;
+  padding: 20px;
+  color: var(--color-font);
+}
+
+.content {
+  margin: 0 auto;
+  max-width: 900px;
+  width: 100%;
+}
+
+.headline {
+  font-family: "Lora", serif;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 40px;
+}
+
+.subheading {
+  font-family: "Lora", serif;
+  font-size: 26px;
+  font-style: italic;
+  color: rgb(48, 43, 91);
+}
+
+.byline {
+  font-family: "Lora", serif;
+  font-size: 15px;
+  color: rgb(35, 67, 44);
+}
+
+.report-links {
+  font-family: "Lora", serif;
+  font-size: medium;
+  font-style: italic;
+  white-space: nowrap;
+}
+
+.button-link {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: rgb(35, 31, 66);
+  color: white;
+  text-decoration: none;
+  font-family: "Lora", serif;
+}
+
+.button-link:hover {
+  background-color: rgb(58, 52, 105);
+  color: white;
+}
+
+.navbar-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: clamp(18px, 3vw, 42px);
+  padding: 16px 0;
+  font-family: "Lora", serif;
+  font-size: 18px;
+  font-style: italic;
+  color: rgb(35, 67, 44);
+}
+
+/* ================= TIMELINE ALIGNMENT ================= */
+
+section {
+  display: flex;
+  align-items: stretch; /* Makes the vertical line stretch full height */
+  gap: 20px;
+}
+
+/* Fixed width ensures 1500s and 1936-1975 take the exact same column space */
+.section-title {
+  flex: 0 0 180px;
+  text-align: right;
+  font-family: "Lora", serif;
+  font-size: 28px;
+  font-weight: bold;
+  line-height: 1.2;
+}
+
+article {
+  display: flex;
+  gap: 20px;
+  flex: 1;
+}
+
+aside {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 0 0 20px;
+}
+
+.dot {
+  width: 14px;
+  height: 14px;
+  margin-top: 8px; /* Aligns dot vertically with the date text */
+  border-radius: 50%;
+  background-color: var(--color-font);
+  flex-shrink: 0;
+}
+
+.line {
+  flex-grow: 1;
+  margin-top: 6px;
+  width: 3px;
+  background-color: var(--color-font);
+  min-height: 40px;
+}
+
+.timeline-text {
+  padding-bottom: 2.5rem;
+  flex: 1;
+}
+
+.timeline-heading {
+  font-family: "Lora", serif;
+  font-size: 32px;
+  font-style: italic;
+  margin-top: 4px;
+}
+
+.hover-container {
+  position: relative; /* Anchors the absolute text box to this element */
+  display: inline-block;
+  cursor: pointer;
+}
+
+.hover-box {
+  visibility: hidden;
+  opacity: 0;
+  transition: opacity 0.2s ease-in-out;
+  
+  /* Positioning */
+  position: absolute;
+  bottom: 125%; /* Places the box above the text */
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10;
+  
+  /* Box Styling */
+  width: 200px;
+  background-color: #333;
+  color: #fff;
+  text-align: center;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+/* Reveals the box on hover */
+.hover-container:hover .hover-box {
+  visibility: visible;
+  opacity: 1;
+}
+
+
+/* ================= ARTICLE & HEADINGS ================= */
+
+h2 {
+  font-family: "Lora", serif;
+  font-size: 25px;
+  color: rgb(35, 67, 44);
+}
+
+h3 {
+  font-family: "Lora", serif;
+  font-size: 20px;
+  color: rgb(35, 67, 44);
+}
+
+.article {
+  max-width: 900px;
+  margin: 0 auto;
+  font-family: "Lora", serif;
+  font-size: 20px;
+  line-height: 1.6;
+  color: rgb(1, 14, 4);
+}
+
+.article-image {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  height: auto;
+}
